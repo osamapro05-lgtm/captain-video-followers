@@ -1,0 +1,25 @@
+{
+  "style": "big-word",
+  "keep": [[0.45, 10.4]],
+  "light": false,
+  "colors": {
+    "main": ["#ffffff", "#a9c4ff 55%", "#5b86ff"],
+    "hot": ["#ff3fa8", "#ff7ac6 60%", "#ffc1e4"],
+    "soft": ["#ffffff", "#c9b8ff"]
+  },
+  "accent": "#ff4fb0",
+  "night": ["#4a1f8f", "#1a0d4a", "#08041d"],
+  "shade": "linear-gradient(#05031acc,#05031aaa 32%,#0000 50%)",
+  "scenes": [2.45, 5.4, 8.62],
+  "dark": [{"in": 5.4, "out": 8.62, "scale": 1.02, "head_x": 405, "feet_y": 1870, "shift": 0, "bright": 1.2}],
+  "words": [
+    {"text": "عندك", "small": true, "x": 800, "y": 270, "in": 0, "out": 1.5},
+    {"text": "مشاكل", "size": 310, "y": 480, "in": 0.7, "out": 1.5},
+    {"text": "في التمرين", "small": true, "layer": "front", "y": 1440, "in": 1.16, "out": 2.45},
+    {"text": "الحل", "size": 360, "y": 480, "in": 2.88, "out": 3.5, "color": "hot"},
+    {"text": "مزاجك", "size": 320, "y": 440, "in": 8.04, "out": 8.56, "color": "soft"},
+    {"text": "أحسن", "size": 360, "y": 480, "in": 9.7, "out": 99}
+  ],
+  "cards": [],
+  "icons": [{"icon": "smile", "x": 150, "y": 1240, "in": 8.04, "out": 8.56, "color": "#ff9bd5"}]
+}

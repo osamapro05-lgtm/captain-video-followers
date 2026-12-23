@@ -1,0 +1,7 @@
+Captain Video Followers: free to use for your own and your clients' videos. Please don't resell the kit.
+Provided as is, without warranty. Not affiliated with Anthropic.
+
+Included: Cairo font, SIL Open Font License 1.1 (engine/fonts/OFL.txt).
+Downloaded by setup from their own sources, under their own licences:
+Robust Video Matting (GPL-3.0), faster-whisper (MIT), Whisper large-v3-turbo (MIT), ONNX Runtime (MIT),
+Playwright (Apache-2.0), imageio-ffmpeg (BSD-2-Clause) with FFmpeg (GPL), NumPy (BSD-3-Clause), Pillow (MIT-CMU).

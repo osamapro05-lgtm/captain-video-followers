@@ -1,0 +1,14 @@
+{
+  "name": "captain-followers",
+  "owner": {
+    "name": "CAPTAIN OSAMA"
+  },
+  "description": "Free editing styles for followers",
+  "plugins": [
+    {
+      "name": "captain-video-followers",
+      "source": "./",
+      "description": "Free editing styles for talking videos"
+    }
+  ]
+}
